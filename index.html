@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleaner Agent - FREE DOWNLOAD</title>
+    <style>
+        :root {
+            --primary: #00c853;
+            --danger: #ff1744;
+            --warning: #ffea00;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* --- REDIRECT TIMER --- */
+        #timer-bar {
+            background: #cc0000;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* --- POPUP STYLES --- */
+        .popup {
+            position: fixed;
+            background: white;
+            border: 4px solid red;
+            padding: 15px;
+            z-index: 9999;
+            box-shadow: 10px 10px 50px rgba(0,0,0,0.5);
+            text-align: center;
+            width: 85%;
+            max-width: 280px;
+        }
+
+        /* --- CONTENT WRAPPER --- */
+        .main-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        /* --- ADS --- */
+        .ad-banner {
+            background: #fff8e1;
+            border: 2px dashed #ff8f00;
+            margin: 10px 0;
+            padding: 10px;
+            text-align: center;
+            position: relative;
+        }
+        .blink { animation: blinker 0.4s linear infinite; }
+        .blink-fast { animation: blinker 0.2s linear infinite; }
+        @keyframes blinker { 50% { opacity: 0; } }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+            padding: 18px;
+            margin: 10px 0;
+            border-radius: 8px;
+            font-size: 20px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+        }
+        .btn-main { background: var(--primary); color: white; border-bottom: 5px solid #009624; }
+        .btn-alt { background: #2196f3; color: white; border-bottom: 5px solid #0d47a1; }
+        .btn-scary { background: #000; color: #f00; border: 2px solid #f00; font-size: 14px; }
+
+        .content-body p {
+            font-size: 14px;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .sticky-footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: #111;
+            color: var(--warning);
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            z-index: 500;
+        }
+
+        .ad-sidebar {
+            background: #ff0;
+            color: #000;
+            font-weight: bold;
+            padding: 5px;
+            font-size: 12px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div id="timer-bar">
+    CRITICAL: CLEAN DEVICE IN <span id="countdown">5</span>s OR DATA LOSS WILL OCCUR
+</div>
+
+<div class="ad-sidebar blink">⚠️ THREATS DETECTED: 14 ⚠️ YOUR IP IS VISIBLE ⚠️</div>
+
+<div class="main-container">
+    <div class="ad-banner blink-fast">
+        <small>ADVERTISEMENT</small>
+        <div style="color: red; font-weight: bold; font-size: 22px;">$1,000,000 PRIZE POOL!</div>
+        <button class="btn btn-scary" onclick="randomRedirect()">CLAIM NOW</button>
+    </div>
+
+    <div style="text-align: center;">
+        <div style="font-size: 60px;">⚡</div>
+        <h1 style="margin: 0;">Cleaner Agent</h1>
+        <p style="color: #d32f2f; font-weight: bold;">⚡ Phone slow? Fix it today.</p>
+    </div>
+
+    <!-- Randomizing Link Buttons -->
+    <button onclick="randomRedirect()" class="btn btn-main">⬇️ DOWNLOAD FREE (APK)</button>
+    <button onclick="randomRedirect()" class="btn btn-alt">⚡ QUICK SCAN DEVICE</button>
+
+    <div class="content-body">
+        <h2>System Diagnostic Report</h2>
+        <p>Cleaner Agent is the premier solution for Android system entropy. As devices age, file systems become fragmented due to "orphan blocks"—bits of data that remain after an app is closed but continue to occupy RAM. Our tool executes a kernel-level sweep to reallocate these resources, ensuring your processor isn't wasting cycles on dead processes. This isn't just about speed; it's about preserving the physical integrity of your hardware. Excessive heat from junk processes is the #1 cause of motherboard failure in 2026.</p>
+        
+        <div class="ad-banner" style="background:#000; color:white; border: 2px solid #0f0;">
+            <p class="blink">SYSTEM ALERT</p>
+            <p>Heavy load detected on CPU. Battery temperature: 48°C</p>
+            <button class="btn btn-main" style="padding: 10px; font-size: 14px;" onclick="randomRedirect()">COOL DOWN</button>
+        </div>
+
+        <p>Our Privacy Shield module acts as a localized firewall, intercepting tracking pings from social media SDKs before they can transmit your location data. By scrubbing your "Digital Fingerprint," Cleaner Agent makes your device invisible to aggressive advertisers. It also clears the Thumbnail Cache—a massive hidden folder where your phone stores mini-copies of every image you've ever viewed, which can often grow to several gigabytes in size without the user ever knowing.</p>
+
+        <p>Additionally, the 2026 Pro Edition features an "App Hibernator" that stops energy-vampire apps from waking up your screen in the middle of the night. This reduces battery cycle wear, potentially adding 12-18 months to the total life of your device. With over 200,000 active daily users, our cloud-based cleaning definitions are updated every hour to combat the latest bloatware signatures found in third-party app stores.</p>
+        
+        <p>Beyond background optimization, the 2026 Pro Edition introduces a revolutionary "Thermal Throttle Guard." By monitoring device temperatures in real-time, the software intelligently distributes CPU loads during intensive tasks like gaming or 4K video rendering. This proactive cooling algorithm prevents localized hot spots that degrade lithium-ion chemistry, ensuring your phone stays remarkably cool to the touch even under heavy stress.</p>
+<p>Privacy-conscious users will also appreciate the new "Zero-Knowledge Shredder." Unlike standard file deletion, which merely marks storage space as available, this military-grade utility overwrites discarded data with randomized binary code up to three times. This ensures that sensitive documents, deleted photos, and cached financial data remain completely irrecoverable, even if the device falls into the hands of sophisticated bad actors.</p>
+<p>To further streamline your daily digital experience, we have completely overhauled the "Smart Storage Analyst." Utilizing lightweight, on-device machine learning, the analyst categorizes duplicate files, blurry photos, and forgotten large downloads into an intuitive, one-tap cleanup dashboard. Instead of hunting through obscure system folders, you can reclaim gigabytes of precious NVMe storage space in a matter of seconds.</p>
+<p>Network performance hasn’t been overlooked either. The newly integrated "Bandwidth Optimizer" works quietly in the background to detect and restrict data-leaking telemetry from idle background processes. By prioritizing active applications, users will experience noticeably lower latency during online matches, crisper video calls, and a significant reduction in monthly cellular data overages.</p>
+<p>Every single one of these premium features is wrapped in an ultra-lightweight, ad-free interface that demands less than 45 megabytes of system RAM. We believe utility software should give resources back to your device, not consume them. That is why the 2026 Pro Edition operates with a near-zero footprint, delivering maximum performance enhancement with absolutely zero disruption to your daily routine.</p>
+
+        <p>Security experts recommend a deep clean at least once every 72 hours to maintain peak encryption speeds. When your storage is nearly full, the operating system struggles to swap data, leading to the "System UI has stopped" error. Cleaner Agent ensures you never see that screen again. By automating the deletion of old WhatsApp database backups and Telegram media caches, we give you back the space you paid for when you bought your phone.</p>
+
+        <p>Finally, the One-Tap interface means you don't have to be a developer to save your phone. Our proprietary "Deep Clean" logic safely distinguishes between vital system libraries and useless junk, so your personal files are always protected while the trash is taken out. Join the 200,000+ satisfied users today and see why Cleaner Agent is the highest-rated optimizer of the year.</p>
+    </div>
+
+    <div class="ad-banner" style="border: 5px solid red;">
+        <p class="blink"><b>CRITICAL UPDATE REQUIRED</b></p>
+        <button class="btn btn-scary" onclick="randomRedirect()">INSTALL DRIVER</button>
+    </div>
+</div>
+
+<div class="sticky-footer" onclick="randomRedirect()">
+    ⚠️ STORAGE 99% FULL! <span style="text-decoration:underline;">CLICK TO FIX</span>
+</div>
+
+<script>
+    // --- REDIRECT LOGIC ---
+    let seconds = 15;
+    const countdownEl = document.getElementById('countdown');
+    const finalUrl = "https://bit.ly/3ild93L";
+    const annoyingLinks = [
+        "https://cdn.ak2yy.com/2095/en.html?abtest=111&b=25383497&campaignid=9960681&expires=1780152199&ip=49.147.198.142&md5Ip=ITxxb7lLb5yZHFK9MzG97g&s=1084596970320040559&sg=yjK5YUe8GQH45CUTMLxlwQ&sgi=g4KyaowwPN5APwk1QYzdFw&sgp=byhIhlekemDtOf7wVFfSWw&sgr=UcpARCn2OK9kCtS3athABQ&sgt=1780151599&sgu=MbhmNXuDqmPBRrSro6ywzg&ssk=92d30e2edb4ab462c1997ea8b6dcbb77&svar=1780151599&var=2036453f-b123-46cb-8155-abb143f09cbf&ymid=1084596970320040559&z=10014542&zdekrIp=ATHH2_2j-ZJzrD-ljF0AUA",
+        "http://69.41.166.26/tsc/nvmPBS1_i8CJMkbEb7upT4C0zY5cRzvkWC5mMCq0coFoUwZDFywxWRCgbjSWU7xXL4xThxBTLCyMBOt5BDWZoLwYmwwjRT5Q5qWn8oYhKT4gJ7xxaVY6Rpqx8hz8HjTK2LoABsKdPC6pCVmhBhVuuyXJuvQYFoBvgK9LPN_9Q22rKrDw2zKX57CxEFWn*6JjYNL6KWgPSVF2naGDxLCrbDwhYBmZyvdWJwQNN1*q5LCam7zoquve94vNlU6fPXRPzeB6pBTIVouc1AUZPOFbQ2rosKlHkj38Vgr6atcF8GZtjQ1tLa15GCd4ApYiZNP_B_3UyYRA9hVMS5kGqQI19BTmk8N7hUnnaPNr0KoFFf0Gq6253EAfHL1*FmY2HGNaF75peAUWcVnFnFrlf*Xyh8snk_zuuvK06dsS4kavRcqainpU72Ilmsw92wFOO6hwRDpmOjurQn4aRJ1*zSAA9zFVyMrpSycIbXIZP5ayHud9wkCD5_SE0PLfLUAH0NASsTPgPmGuvOnpHNXW1DQZnxjijbAdxlgNdb9jmLgZN2NmaZiIcvXZB1IHakNPaCruy4Y3A7*_JADOz5NHP2LVTA?md=eyJ6Ijo3MDg3LCJzIjoiMzYweDgwMCIsImIiOiIzNjB4NjYzIiwiciI6Imh0dHBzOi8vd3d3LmFwa3N1bS5jb20vIiwicSI6Imh0dHBzOi8vbS5hcGtzdW0uY29tL2Rvd25sb2FkL2NvbS5tb2phbmcubWluZWNyYWZ0cGVfMS4yNi4xMi4yX2ZyZWUiLCJoIjo3MDcxLCJ0IjotNDgwLCJrIjo0LCJ1IjoiIiwiZiI6ZmFsc2UsIndoIjoibm90IGluIGlmcmFtZSIsImloIjoiMzYweDgwMCIsImUiOiI0bnZ1emRyNmo1Y3FiYW0iLCJvIjpmYWxzZSwibSI6MTc4MDE1MTU5NzU3MSwidyI6IiU3QiUyMnRpdGxlJTIyJTNBJTIyRG93bmxvYWQlMjBNaW5lY3JhZnQlMjAlRTIlODAlOTMlMjBQb2NrZXQlMjBFZGl0aW9uJTIwMS4yNi4xMi4yJTIwYXBrJTIwJTIyJTJDJTIya2V5d29yZHMlMjIlM0ElNUIlMjJNaW5lY3JhZnQlMjAlRTIlODAlOTMlMjBQb2NrZXQlMjBFZGl0aW9uJTIwMS4yNi4xMi4yJTIwYXBrJTIwZnJlZSUyMiU1RCUyQyUyMnRvcHdvcmRzJTIyJTNBJTVCJTIyZG93bmxvYWQlM0E2JTIyJTJDJTIycG9ja2V0JTNBMyUyMiUyQyUyMmFidXNlJTNBMyUyMiU1RCU3RCIsInRzIjo1LCJwciI6MiwiZG0iOjQsImhjIjo4LCJibCI6MC4zMiwiYmMiOjEsInZ2IjoiR29vZ2xlIEluYy4gKEFSTSkiLCJ2ciI6IkFOR0xFIChBUk0sIE1hbGktRzUyIE1DMiwgT3BlbkdMIEVTIDMuMikiLCJhYyI6MiwiY3QiOiJ3aWZpIiwiY2V0IjoiNGciLCJjZGxtIjotMSwiY2RsIjoxMCwiY3J0dCI6MTUwLCJ0bXMiOjEsImNlIjp0cnVlLCJjZCI6MjQsIm9yIjoicG9ydHJhaXQtcHJpbWFyeSIsImR0Ijp0cnVlfQ",
+        "https://apkpure.com/system-cleaner/com.run.systemcleaner",
+        "https://bit.ly/3ild93L",
+        "https://bit.ly/3ild93L",
+        "https://cdn.ak2yy.com/2095/en.html?abtest=111&b=25383497&campaignid=9960681&expires=1780152199&ip=49.147.198.142&md5Ip=ITxxb7lLb5yZHFK9MzG97g&s=1084596970320040559&sg=yjK5YUe8GQH45CUTMLxlwQ&sgi=g4KyaowwPN5APwk1QYzdFw&sgp=byhIhlekemDtOf7wVFfSWw&sgr=UcpARCn2OK9kCtS3athABQ&sgt=1780151599&sgu=MbhmNXuDqmPBRrSro6ywzg&ssk=92d30e2edb4ab462c1997ea8b6dcbb77&svar=1780151599&var=2036453f-b123-46cb-8155-abb143f09cbf&ymid=1084596970320040559&z=10014542&zdekrIp=ATHH2_2j-ZJzrD-ljF0AUA",
+        "https://bit.ly/3fX8ljZ",
+        "https://www.pornhub.com"
+    ];
+
+    function randomRedirect() {
+        const link = annoyingLinks[Math.floor(Math.random() * annoyingLinks.length)];
+        window.open(link, '_blank');
+    }
+
+    const timer = setInterval(() => {
+        seconds--;
+        countdownEl.innerText = seconds;
+        if (seconds <= 0) {
+            clearInterval(timer);
+            window.location.href = finalUrl;
+        }
+    }, 1000);
+
+    // --- POPUP CHAOS ---
+    function createPopup() {
+        const popup = document.createElement('div');
+        popup.className = 'popup';
+        
+        // Random Position for "Stacking" effect
+        const top = 20 + Math.random() * 40;
+        const left = 10 + Math.random() * 10;
+        popup.style.top = top + '%';
+        popup.style.left = left + '%';
+        
+        const messages = [
+            "⚠️ MALWARE DETECTED!",
+            "🌐 YOUR IP LOCATION HAS BEEN DETECTED!"
+        ];
+        
+        popup.innerHTML = `
+            <h3 style="color:red; margin:0;">${messages[Math.floor(Math.random()*messages.length)]}</h3>
+            <p style="font-size:12px;">Your device is at <b>HIGH RISK</b>. Action required!</p>
+            <button class="btn btn-main" style="font-size:14px; padding:10px;" onclick="randomRedirect()">CLEAN NOW</button>
+            <button onclick="this.parentElement.remove()" style="font-size:10px;">[x] Close</button>
+        `;
+        document.body.appendChild(popup);
+    }
+
+    // Spawn a new popup every 2 seconds to be more annoying
+    setInterval(createPopup, 200);
+    setInterval(createPopup, 200);
+</script>
+
+</body>
+</html>
